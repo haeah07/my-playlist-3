@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="my-playlist.css">
+    <title>최애 앨범 소개</title>
+    
+    <style>
+        /* 여기서부터 자유롭게 코딩을 시작하세요! */
+        /* (강사님이 주신 필수 색상 2개 잊지 마세요!) */
+
+        * {
+            margin: 0;
+            padding: 0;
+            /* 테두리 두께를 크기에 포함시키는 마법의 속성 (나중에 배웁니다!) */
+            box-sizing: border-box; 
+        }
+
+        body {
+            /* 0. 배경색과 기본 폰트 설정, 전체 여백 */
+            padding: 20px;
+        }
+
+        /* 1. 타이포그래피 (h1, h2, .artist-name 등) 폰트, 색상, 크기, 정렬 */
+
+
+        /* 2. 가사 영역 (.lyrics-box) 및 하이라이트 글자(.highlight) 강조 */
+
+
+        /* 3. 목록(#charm-list) 불릿 기호 지우고 예쁘게 꾸미기 */
+
+
+        /* 4. 표(#track-table) 한 줄 테두리(border-collapse), 패딩, 짝수줄 배경색(:nth-child) */
+
+
+        /* 5. 버튼(.listen-btn) 꾸미고 호버(:hover) 효과 넣기 */
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>'3조 플레이리스트'</h1>
+        <p class="subtitle">다채로운 매력으로 가득 찬 플레이리스트</p>
+    </header>
+
+    <section class="lyrics-section">
+        <h2>🎵 킬링 파트 가사</h2>
+        <div class="lyrics-box">
+            <p>Cause I'm a pilot🚀 anywhere🪐</p>
+            <p class="highlight">Lighting star🌟 Shooting star💫</p>
+            <p>줄게🎁 내 Galaxy🌌</p>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <h2>✨ 입덕 포인트</h2>
+        <ul id="charm-list">
+            <li>특유의 딕션과 몽글몽글한 음색!</li>
+            <li>고백처럼 순수하면서도 커다란 마음을 전하는 가사</li>
+            <li>밤하늘을 걷는 듯한 통통 튀는 멜로디</li>
+        </ul>
+    </section>
+
+    <section class="track-section">
+        <h2>🎧 추천 플레이리스트</h2>
+        <table id="track-table">
+            <thead>
+                <tr>
+                    <th>Track</th>
+                    <th>곡명</th>
+                    <th>Play Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>01</td>
+                    <td>물들이자</td>
+                    <td>3:27</td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td>우주를 줄게</td>
+                    <td>3:35</td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td>EXCLUSIVE</td>
+                    <td>2:14</td>
+                </tr>
+                <tr>
+                    <td>04</td>
+                    <td>문어의 꿈</td>
+                    <td>4:31</td>
+                </tr>
+                <tr>
+                    <td>05</td>
+                    <td>슈퍼스타</td>
+                    <td>3:05</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer id="album-footer">
+        <button class="listen-btn">전곡 스밍하러 가기</button>
+    </footer>
+</body>
+</html>
